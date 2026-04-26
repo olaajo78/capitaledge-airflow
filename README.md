@@ -160,7 +160,9 @@ The Looker Studio dashboard surfaces:
 - **Price trend** — closing price over time
 - **Analyst sentiment** — stacked bar of buy/hold/sell ratings by month
 
-[Add your Looker Studio dashboard link here]
+🔗 **[View Live Dashboard →](https://datastudio.google.com/s/qgS4ZTqYT8U)**
+
+*Public link — anyone with the URL can view. Built in Looker Studio, sources Gold table directly from BigQuery.*
 
 ---
 
