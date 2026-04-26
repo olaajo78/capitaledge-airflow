@@ -1,0 +1,8 @@
+# Astro Runtime includes the following pre-installed providers packages: https://www.astronomer.io/docs/astro/runtime-image-architecture#provider-packages
+# Packages needed by extract.py and load_to_bronze.py
+requests
+pandas
+python-dotenv
+google-cloud-storage
+google-cloud-bigquery
+apache-airflow-providers-google

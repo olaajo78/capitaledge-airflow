@@ -1,0 +1,27 @@
+
+# Credentials — NEVER commit these
+.env
+include/.env
+include/gcp-key.json
+*-key.json
+
+# Astro / Airflow local state
+.astro/
+airflow_settings.yaml
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+webserver_config.py
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
